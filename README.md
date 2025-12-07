@@ -1,3 +1,4 @@
+
 The Mail Extractor is a Bash script designed to extract email addresses from any text file. It can also optionally filter the results according to a specific email domain (e.g., gmail.com, company.org).
 
 This tool is useful for:
